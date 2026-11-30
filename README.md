@@ -147,3 +147,4 @@
 | 145 | [Maximum Number of Items From Sale I](./LeetCode/Medium/Maximum%20Number%20of%20Items%20From%20Sale%20I) | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | 27 Nov 2026 | 07:53 pm |
 | 146 | [Maximum Number of Items From Sale II](./LeetCode/Medium/Maximum%20Number%20of%20Items%20From%20Sale%20II) | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | 28 Nov 2026 | 11:01 pm |
 | 147 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 06:25 pm |
+| 148 | [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | 30 Nov 2026 | 01:54 pm |
