@@ -1,12 +1,12 @@
 {
-  "totalSolved": 148,
-  "currentStreak": 12,
+  "totalSolved": 149,
+  "currentStreak": 13,
   "maxStreak": 20,
-  "lastSyncDate": "2026-11-30",
+  "lastSyncDate": "2026-12-01",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 36,
-    "medium": 90,
+    "medium": 91,
     "hard": 22,
     "basic": 0
   },
@@ -158,7 +158,8 @@
     "LeetCode_Maximum_Number_of_Items_From_Sale_I": true,
     "LeetCode_Maximum_Number_of_Items_From_Sale_II": true,
     "LeetCode_Process_Restricted_Friend_Requests": true,
-    "LeetCode_Apply_Discount_Every_n_Orders": true
+    "LeetCode_Apply_Discount_Every_n_Orders": true,
+    "LeetCode_Ugly_Number_III": true
   },
   "activityHistory": {
     "2026-08-03": 1,
@@ -244,9 +245,10 @@
     "2026-11-27": 1,
     "2026-11-28": 1,
     "2026-11-29": 1,
-    "2026-11-30": 1
+    "2026-11-30": 1,
+    "2026-12-01": 1
   },
   "todayProblems": [
-    "Apply Discount Every n Orders"
+    "Ugly Number III"
   ]
 }
