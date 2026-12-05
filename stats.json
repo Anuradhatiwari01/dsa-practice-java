@@ -1,12 +1,12 @@
 {
-  "totalSolved": 152,
-  "currentStreak": 16,
+  "totalSolved": 153,
+  "currentStreak": 17,
   "maxStreak": 20,
-  "lastSyncDate": "2026-12-04",
+  "lastSyncDate": "2026-12-05",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 37,
-    "medium": 92,
+    "medium": 93,
     "hard": 23,
     "basic": 0
   },
@@ -162,7 +162,8 @@
     "LeetCode_Ugly_Number_III": true,
     "LeetCode_Smallest_String_With_Swaps": true,
     "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
-    "LeetCode_First_Matching_Character_From_Both_Ends": true
+    "LeetCode_First_Matching_Character_From_Both_Ends": true,
+    "LeetCode_Resulting_String_After_Adjacent_Removals": true
   },
   "activityHistory": {
     "2026-08-03": 1,
@@ -252,9 +253,10 @@
     "2026-12-01": 1,
     "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-05": 1
   },
   "todayProblems": [
-    "First Matching Character From Both Ends"
+    "Resulting String After Adjacent Removals"
   ]
 }
