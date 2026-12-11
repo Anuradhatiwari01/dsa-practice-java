@@ -1,12 +1,12 @@
 {
-  "totalSolved": 156,
-  "currentStreak": 20,
+  "totalSolved": 157,
+  "currentStreak": 1,
   "maxStreak": 20,
-  "lastSyncDate": "2026-12-08",
+  "lastSyncDate": "2026-12-11",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 37,
-    "medium": 95,
+    "medium": 96,
     "hard": 24,
     "basic": 0
   },
@@ -166,7 +166,8 @@
     "LeetCode_Resulting_String_After_Adjacent_Removals": true,
     "LeetCode_Valid_Arrangement_of_Pairs": true,
     "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true,
-    "LeetCode_Minimum_Average_Difference": true
+    "LeetCode_Minimum_Average_Difference": true,
+    "LeetCode_Subsequence_After_One_Replacement": true
   },
   "activityHistory": {
     "2026-08-03": 1,
@@ -260,9 +261,10 @@
     "2026-12-05": 1,
     "2026-12-06": 1,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-11": 1
   },
   "todayProblems": [
-    "Minimum Average Difference"
+    "Subsequence After One Replacement"
   ]
 }

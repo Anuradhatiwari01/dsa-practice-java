@@ -156,3 +156,4 @@
 | 154 | [Valid Arrangement of Pairs](./LeetCode/Hard/Valid%20Arrangement%20of%20Pairs) | [LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | 06 Dec 2026 | 07:59 am |
 | 155 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 07 Dec 2026 | 07:54 am |
 | 156 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 07:58 pm |
+| 157 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 05:41 pm |
