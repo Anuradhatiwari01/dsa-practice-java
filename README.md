@@ -158,3 +158,4 @@
 | 156 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 07:58 pm |
 | 157 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 05:41 pm |
 | 158 | [Maximum Product of Three Elements After One Replacement](./LeetCode/Medium/Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | 13 Dec 2026 | 12:46 am |
+| 159 | [Fizz Buzz](./LeetCode/Easy/Fizz%20Buzz) | [LeetCode](https://leetcode.com/problems/fizz-buzz/) | Easy | 13 Dec 2026 | 01:26 am |
