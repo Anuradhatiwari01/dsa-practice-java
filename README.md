@@ -161,3 +161,4 @@
 | 159 | [Fizz Buzz](./LeetCode/Easy/Fizz%20Buzz) | [LeetCode](https://leetcode.com/problems/fizz-buzz/) | Easy | 13 Dec 2026 | 01:26 am |
 | 160 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 10:39 am |
 | 161 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 02:52 pm |
+| 162 | [Happy Number](./LeetCode/Easy/Happy%20Number) | [LeetCode](https://leetcode.com/problems/happy-number/) | Easy | 15 Dec 2026 | 10:31 pm |
