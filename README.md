@@ -164,3 +164,4 @@
 | 162 | [Happy Number](./LeetCode/Easy/Happy%20Number) | [LeetCode](https://leetcode.com/problems/happy-number/) | Easy | 15 Dec 2026 | 10:31 pm |
 | 163 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 16 Dec 2026 | 02:24 pm |
 | 164 | [Excel Sheet Column Title](./LeetCode/Easy/Excel%20Sheet%20Column%20Title) | [LeetCode](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | 16 Dec 2026 | 03:35 pm |
+| 165 | [All Divisors of Number](./GeeksForGeeks/Easy/All%20Divisors%20of%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | Easy | 16 Dec 2026 | 04:54 pm |
