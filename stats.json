@@ -1,13 +1,13 @@
 {
-  "totalSolved": 166,
-  "currentStreak": 3,
+  "totalSolved": 167,
+  "currentStreak": 4,
   "maxStreak": 20,
-  "lastSyncDate": "2026-12-17",
+  "lastSyncDate": "2026-12-18",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 42,
     "medium": 100,
-    "hard": 24,
+    "hard": 25,
     "basic": 0
   },
   "syncedProblems": {
@@ -176,7 +176,8 @@
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
     "LeetCode_Excel_Sheet_Column_Title": true,
     "GeeksForGeeks_All_Divisors_of_Number": true,
-    "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true
+    "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true,
+    "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true
   },
   "activityHistory": {
     "2026-08-03": 1,
@@ -275,9 +276,10 @@
     "2026-12-13": 3,
     "2026-12-15": 2,
     "2026-12-16": 3,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-18": 1
   },
   "todayProblems": [
-    "Longest Arithmetic Sequence After Changing At Most One Element"
+    "Minimum Cost to Divide Array Into Subarrays"
   ]
 }

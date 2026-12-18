@@ -166,3 +166,4 @@
 | 164 | [Excel Sheet Column Title](./LeetCode/Easy/Excel%20Sheet%20Column%20Title) | [LeetCode](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | 16 Dec 2026 | 03:35 pm |
 | 165 | [All Divisors of Number](./GeeksForGeeks/Easy/All%20Divisors%20of%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | Easy | 16 Dec 2026 | 04:54 pm |
 | 166 | [Longest Arithmetic Sequence After Changing At Most One Element](./LeetCode/Medium/Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | 17 Dec 2026 | 11:21 am |
+| 167 | [Minimum Cost to Divide Array Into Subarrays](./LeetCode/Hard/Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays) | [LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | 18 Dec 2026 | 12:19 pm |
