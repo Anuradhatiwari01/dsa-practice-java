@@ -1,12 +1,12 @@
 {
-  "totalSolved": 168,
-  "currentStreak": 5,
+  "totalSolved": 169,
+  "currentStreak": 6,
   "maxStreak": 20,
-  "lastSyncDate": "2026-12-19",
+  "lastSyncDate": "2026-12-20",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 43,
-    "medium": 100,
+    "medium": 101,
     "hard": 25,
     "basic": 0
   },
@@ -178,7 +178,8 @@
     "GeeksForGeeks_All_Divisors_of_Number": true,
     "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true,
     "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true,
-    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
+    "LeetCode_Sum_of_Subarray_Ranges": true
   },
   "activityHistory": {
     "2026-08-03": 1,
@@ -279,9 +280,10 @@
     "2026-12-16": 3,
     "2026-12-17": 1,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
   "todayProblems": [
-    "Check If String Is a Prefix of Array"
+    "Sum of Subarray Ranges"
   ]
 }
