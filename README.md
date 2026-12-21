@@ -169,3 +169,4 @@
 | 167 | [Minimum Cost to Divide Array Into Subarrays](./LeetCode/Hard/Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays) | [LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | 18 Dec 2026 | 12:19 pm |
 | 168 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 10:57 am |
 | 169 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 02:40 pm |
+| 170 | [Check if an Original String Exists Given Two Encoded Strings](./LeetCode/Hard/Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings) | [LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | 21 Dec 2026 | 06:50 pm |
