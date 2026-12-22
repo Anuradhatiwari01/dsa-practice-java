@@ -1,12 +1,12 @@
 {
-  "totalSolved": 170,
-  "currentStreak": 7,
+  "totalSolved": 171,
+  "currentStreak": 8,
   "maxStreak": 20,
-  "lastSyncDate": "2026-12-21",
+  "lastSyncDate": "2026-12-22",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 43,
-    "medium": 101,
+    "medium": 102,
     "hard": 26,
     "basic": 0
   },
@@ -180,7 +180,8 @@
     "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true,
     "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
     "LeetCode_Sum_of_Subarray_Ranges": true,
-    "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true
+    "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true,
+    "LeetCode_Product_of_Array_Except_Self": true
   },
   "activityHistory": {
     "2026-08-03": 1,
@@ -283,9 +284,10 @@
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
   },
   "todayProblems": [
-    "Check if an Original String Exists Given Two Encoded Strings"
+    "Product of Array Except Self"
   ]
 }
