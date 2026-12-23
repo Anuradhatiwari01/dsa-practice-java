@@ -1,12 +1,12 @@
 {
-  "totalSolved": 172,
-  "currentStreak": 8,
+  "totalSolved": 173,
+  "currentStreak": 9,
   "maxStreak": 20,
-  "lastSyncDate": "2026-12-22",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-23",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 44,
-    "medium": 102,
+    "medium": 103,
     "hard": 26,
     "basic": 0
   },
@@ -182,7 +182,8 @@
     "LeetCode_Sum_of_Subarray_Ranges": true,
     "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true,
     "LeetCode_Product_of_Array_Except_Self": true,
-    "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true
+    "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
+    "LeetCode_Top_K_Frequent_Elements": true
   },
   "activityHistory": {
     "2026-08-03": 1,
@@ -286,10 +287,10 @@
     "2026-12-19": 1,
     "2026-12-20": 1,
     "2026-12-21": 1,
-    "2026-12-22": 2
+    "2026-12-22": 2,
+    "2026-12-23": 1
   },
   "todayProblems": [
-    "Product of Array Except Self",
-    "Minimum Deletions for At Most K Distinct Characters"
+    "Top K Frequent Elements"
   ]
 }
